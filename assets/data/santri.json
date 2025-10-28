@@ -1,0 +1,6 @@
+[
+  {"id": "S001", "name": "Ahmad Fauzi", "kelas": "X-A", "alamat": "Jl. Merpati No. 12"},
+  {"id": "S002", "name": "Budi Santoso", "kelas": "X-B", "alamat": "Jl. Kenanga No. 3"},
+  {"id": "S003", "name": "Citra Rahma", "kelas": "XI-A", "alamat": "Perumahan Melati"},
+  {"id": "S004", "name": "Dewi Lestari", "kelas": "XI-B", "alamat": "Kompleks Bunga"}
+]
